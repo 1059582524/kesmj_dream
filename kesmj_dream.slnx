@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kesmj_dream.vcxproj" Id="2e781c25-5687-4d9c-b188-b1bddc10011d" />
+</Solution>
